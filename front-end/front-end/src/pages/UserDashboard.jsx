@@ -32,7 +32,7 @@ function UserDashboard() {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/tasks",
+          "https://task-manager-app-gt9w.onrender.com/api/tasks",
           {
             method: "GET",
             headers: {
@@ -128,7 +128,7 @@ const handleStatusChange = async (id, newStatus) => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/tasks/${id}`,
+      `https://task-manager-app-gt9w.onrender.com/api/tasks/${id}`,
       {
         method: "PUT",
         headers: {

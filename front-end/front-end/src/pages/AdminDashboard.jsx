@@ -32,13 +32,13 @@ function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const [usersResponse, tasksResponse] = await Promise.all([
-        fetch("http://localhost:5000/api/users/admin/all", {
+        fetch("https://task-manager-app-gt9w.onrender.com/api/users/admin/all", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
         }),
 
-        fetch("http://localhost:5000/api/tasks", {
+        fetch("https://task-manager-app-gt9w.onrender.com/api/tasks", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -73,13 +73,13 @@ function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const [usersResponse, tasksResponse] = await Promise.all([
-        fetch("http://localhost:5000/api/users/admin/all", {
+        fetch("https://task-manager-app-gt9w.onrender.com/api/users/admin/all", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
         }),
 
-        fetch("http://localhost:5000/api/tasks", {
+        fetch("https://task-manager-app-gt9w.onrender.com/api/tasks", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -131,7 +131,7 @@ function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/users/create-manager",
+        "https://task-manager-app-gt9w.onrender.com/api/users/create-manager",
         {
           method: "POST",
           headers: {

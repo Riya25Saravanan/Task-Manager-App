@@ -17,7 +17,7 @@ useEffect(() => {
       const token = localStorage.getItem("token");
        console.log("Manager Token:", token);
       const response = await fetch(
-        "http://localhost:5000/api/users",
+        "https://task-manager-app-gt9w.onrender.com/api/users",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -47,7 +47,7 @@ useEffect(() => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/tasks",
+        "https://task-manager-app-gt9w.onrender.com/api/tasks",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -163,7 +163,7 @@ useEffect(() => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      "http://localhost:5000/api/tasks",
+      "https://task-manager-app-gt9w.onrender.com/api/tasks",
       {
         method: "POST",
         headers: {
@@ -214,7 +214,7 @@ const handleDeleteTask = async (id) => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/tasks/${id}`,
+      `https://task-manager-app-gt9w.onrender.com/api/tasks/${id}`,
       {
         method: "DELETE",
         headers: {
@@ -245,7 +245,7 @@ const handleDeleteUser = async (id) => {
     const token = localStorage.getItem("token");
 
     const response = await fetch(
-      `http://localhost:5000/api/users/${id}`,
+      `https://task-manager-app-gt9w.onrender.com/api/users/${id}`,
       {
         method: "DELETE",
         headers: {
